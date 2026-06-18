@@ -1,0 +1,4 @@
+# Нормализация переводов строк
+* text=auto eol=lf
+*.ps1 text eol=crlf
+*.sh  text eol=lf

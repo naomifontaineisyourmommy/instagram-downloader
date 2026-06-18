@@ -1,0 +1,24 @@
+# --- СЕКРЕТЫ: никогда не коммитить ---
+cookies.txt
+*.session
+ig_session
+session.py
+
+# --- Скачанные медиа и архив ---
+downloads/
+*.archive.sqlite
+*.sqlite
+
+# --- Python ---
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+
+# --- ОС/редакторы/инструменты ---
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+.claude/

@@ -1,0 +1,15 @@
+# Netscape HTTP Cookie File
+#
+# Это ПРИМЕР. Скопируй файл в cookies.txt и подставь свои значения,
+# либо (проще) экспортируй cookies для instagram.com из браузера — см. README.
+#
+# Формат полей (через ТАБ):
+# domain  include_subdomains  path  secure  expiry  name  value
+#
+# Достаточно одного sessionid, но лучше указать все перечисленные.
+
+.instagram.com	TRUE	/	TRUE	2000000000	sessionid	ВАШ_SESSIONID
+.instagram.com	TRUE	/	TRUE	2000000000	csrftoken	ВАШ_CSRFTOKEN
+.instagram.com	TRUE	/	TRUE	2000000000	ds_user_id	ВАШ_USER_ID
+.instagram.com	TRUE	/	TRUE	2000000000	mid	ВАШ_MID
+.instagram.com	TRUE	/	TRUE	2000000000	ig_did	ВАШ_IG_DID
